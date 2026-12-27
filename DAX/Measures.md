@@ -80,7 +80,6 @@ Counts unique customers, excluding blank customer IDs.
 Customer ID Count =
 CALCULATE(
     DISTINCTCOUNT(Transactions[Customer ID]),
-    REMOVEFILTERS(Transactions),
     Transactions[Customer ID] <> BLANK()
 )
 ```
@@ -169,14 +168,12 @@ Overall Upper Bound Price =
 VAR Q1 =
     CALCULATE(
         PERCENTILE.INC(Transactions[Price], 0.25),
-        REMOVEFILTERS(DimProduct),
         Transactions[StockCodeType] = "Product",
         Transactions[TransactionCategory] = "Transaction"
     )
 VAR Q3 =
     CALCULATE(
         PERCENTILE.INC(Transactions[Price], 0.75),
-        REMOVEFILTERS(DimProduct),
         Transactions[StockCodeType] = "Product",
         Transactions[TransactionCategory] = "Transaction"
     )
