@@ -55,12 +55,12 @@ The report contains 7 pages:
 - Review product cancellations.
 - Improve missing product and customer information.
 - Check unusual product prices.
-- 
+- - Use sales trends to plan stock and seasonal offers.
+- Encourage one-time customers to purchase again.
+  
 ## Dashboard Preview
 
 ![Executive Overview](Screenshots/Executive_Overview.png)
-- Use sales trends to plan stock and seasonal offers.
-- Encourage one-time customers to purchase again.
 
 ## Limitations
 
