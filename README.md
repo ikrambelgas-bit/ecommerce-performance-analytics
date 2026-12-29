@@ -45,7 +45,7 @@ The report contains 7 pages:
 
 - Total gross product revenue: **£20.11M**
 - Net product revenue after recorded cancellations: **£19.34M**
-- Product cancellations: **£770.59K**
+- Recorded product cancellation value: **£770.59K**
 - Repeat customer rate: **75.4%**
 - The UK is the main market.
 - November has the highest monthly revenue.
@@ -55,6 +55,10 @@ The report contains 7 pages:
 - Review product cancellations.
 - Improve missing product and customer information.
 - Check unusual product prices.
+- 
+## Dashboard Preview
+
+![Executive Overview](Screenshots/Executive_Overview.png)
 - Use sales trends to plan stock and seasonal offers.
 - Encourage one-time customers to purchase again.
 
