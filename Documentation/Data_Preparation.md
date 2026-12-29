@@ -58,7 +58,7 @@ The cleaned data was used for sales, customer, product, geographical, and data q
 
 ## Evidence
 
-### Power Query Cleaning
+### Power Query – Data Preparation
 
 ![Power Query Cleaning](Evidence/Power_Query_Cleaning.png)
 
