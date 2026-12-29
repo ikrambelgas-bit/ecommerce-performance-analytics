@@ -19,3 +19,9 @@ I connected the dimension tables to the Transactions table using the following f
 ## Purpose
 
 This model helps organise the data and analyse transactions from different perspectives, including dates, products, customers and countries.
+
+## Evidence
+
+### Power BI Data Model
+
+![Power BI Data Model](Evidence/Data_Model.png)
