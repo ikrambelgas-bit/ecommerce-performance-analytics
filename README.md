@@ -41,6 +41,10 @@ The report contains 7 pages:
 6. Transactions & Data Quality
 7. Price Analysis
 
+## Dashboard Preview
+
+![Executive Overview](Screenshots/Executive_Overview.png)
+
 ## Key Findings
 
 - Total gross product revenue: **£20.11M**
@@ -55,12 +59,8 @@ The report contains 7 pages:
 - Review product cancellations.
 - Improve missing product and customer information.
 - Check unusual product prices.
-- - Use sales trends to plan stock and seasonal offers.
+- Use sales trends to plan stock and seasonal offers.
 - Encourage one-time customers to purchase again.
-  
-## Dashboard Preview
-
-![Executive Overview](Screenshots/Executive_Overview.png)
 
 ## Limitations
 
