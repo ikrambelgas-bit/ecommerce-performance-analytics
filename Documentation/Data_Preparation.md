@@ -55,3 +55,13 @@ I used the available product descriptions to clean the data:
 After these steps, the data was ready for the Power BI data model and report.
 
 The cleaned data was used for sales, customer, product, geographical, and data quality analysis.
+
+## Evidence
+
+### Power Query Cleaning
+
+![Power Query Cleaning](Evidence/Power_Query_Cleaning.png)
+
+### Transaction Classification
+
+![Transaction Classification](Evidence/Transaction_Classification.png)
